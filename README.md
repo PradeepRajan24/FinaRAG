@@ -35,3 +35,7 @@ Needs Python 3.10 to 3.12, Docker and a watsonx.ai project.
 `make help` lists the other commands. API docs are at `http://localhost:8000/docs`. The passwords in `docker-compose.yml` are local development defaults; change them before putting this on a network.
 
 The documents and indexes are not in the repository. Collect them with the scrapers in `scripts/`.
+
+## License
+
+Copyright (c) 2026 Pradeep Rajan. All rights reserved. See [LICENSE](LICENSE).
