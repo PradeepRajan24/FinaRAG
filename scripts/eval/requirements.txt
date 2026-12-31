@@ -1,0 +1,13 @@
+openai>=1.40
+numpy<2.3
+tiktoken
+rank-bm25==0.2.2
+sentence-transformers>=3.0,<6
+torch>=2.2
+einops
+transformers>=4.44,<5
+ragas==0.2.15
+langchain-openai>=0.3,<0.4
+langchain-core>=0.3.50,<0.4
+langchain-community>=0.3.20,<0.4
+langchain>=0.3,<0.4

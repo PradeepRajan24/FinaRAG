@@ -1,0 +1,58 @@
+# BSE Corporate Announcements Scraper Configuration
+
+companies:
+  - name: MARUTI
+    bse_code: "532500"
+    display_name: "Maruti Suzuki India Ltd."
+  
+  - name: M&M
+    bse_code: "500520"
+    display_name: "Mahindra & Mahindra Ltd."
+  
+  - name: TATAMOTORS
+    bse_code: "500570"
+    display_name: "Tata Motors Ltd."
+  
+  - name: BAJAJ-AUTO
+    bse_code: "532977"
+    display_name: "Bajaj Auto Ltd."
+  
+  - name: EICHERMOT
+    bse_code: "505200"
+    display_name: "Eicher Motors Ltd."
+  
+  - name: HEROMOTOCO
+    bse_code: "500182"
+    display_name: "Hero MotoCorp Ltd."
+  
+  - name: TVSMOTOR
+    bse_code: "532343"
+    display_name: "TVS Motor Company Ltd."
+  
+  - name: ASHOKLEY
+    bse_code: "500477"
+    display_name: "Ashok Leyland Ltd."
+  
+  - name: FORCEMOT
+    bse_code: "505200"
+    display_name: "Force Motors Ltd."
+  
+  - name: SMLISUZU
+    bse_code: "505192"
+    display_name: "SML Isuzu Ltd."
+  
+  - name: ATULAUTO
+    bse_code: "531795"
+    display_name: "Atul Auto Ltd."
+
+scraping:
+  start_year: 2020
+  end_year: 2025
+  request_delay: 2.0
+  retry_attempts: 3
+  user_agent: "FinancialRAG-Scraper/1.0 (Educational/Research Purpose)"
+
+storage:
+  backend: "local"
+  path: "./data/raw_documents"
+  metadata_path: "./data/metadata"
